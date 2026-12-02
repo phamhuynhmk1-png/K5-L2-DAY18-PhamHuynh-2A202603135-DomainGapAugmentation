@@ -1,0 +1,84 @@
+{
+  "name": "thu5",
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp các thay đổi có ích: 200 ảnh mô phỏng (tốt hơn 100 ở thu1) cùng lật ngang và dán người của thu4.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "paste_person": 3,
+      "apply_to": "real"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 175,
+  "labels": "26d280f81fe2",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 13,
+        "fp": 13,
+        "ap50": 39.9,
+        "recall": 50.0,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 105,
+        "tp": 66,
+        "fp": 13,
+        "ap50": 69.9,
+        "recall": 62.9,
+        "precision": 83.5
+      },
+      "all": {
+        "support": 131,
+        "tp": 79,
+        "fp": 26,
+        "ap50": 54.9,
+        "recall": 60.3,
+        "precision": 75.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

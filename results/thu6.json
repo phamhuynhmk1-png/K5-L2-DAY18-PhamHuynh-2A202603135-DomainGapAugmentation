@@ -1,0 +1,84 @@
+{
+  "name": "thu6",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu4, tăng imgsz từ 480 lên 640 để vật nhỏ ở xa rõ hơn, vì ảnh misses cho thấy phần lớn lỗi là xe nhỏ bị bỏ sót.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "paste_person": 3,
+      "apply_to": "real"
+    },
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 101,
+  "labels": "26d280f81fe2",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 15,
+        "fp": 17,
+        "ap50": 52.3,
+        "recall": 57.7,
+        "precision": 46.9
+      },
+      "car": {
+        "support": 105,
+        "tp": 70,
+        "fp": 12,
+        "ap50": 74.0,
+        "recall": 66.7,
+        "precision": 85.4
+      },
+      "all": {
+        "support": 131,
+        "tp": 85,
+        "fp": 29,
+        "ap50": 63.1,
+        "recall": 64.9,
+        "precision": 74.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 89.7
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 4,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 92.2
+      }
+    }
+  }
+}

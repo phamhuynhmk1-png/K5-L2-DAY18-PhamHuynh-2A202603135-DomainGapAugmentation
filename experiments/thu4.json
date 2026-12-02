@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3, dán thêm người cắt từ simulator vào bản sao của ảnh thật để bù việc thiếu mẫu person.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "paste_person": 3, "apply_to": "real"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
